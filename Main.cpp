@@ -64,7 +64,7 @@ int main() {
         }
         newton_coefs[j] = coefs[0];
     }
-
+     
     std::wcout << L"Коэф Ньютона: [";
     for (int i = 0; i < n; i++) {
         std::wcout << newton_coefs[i];
